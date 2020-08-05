@@ -1,0 +1,32 @@
+## Diary and Cheese production
+
+Did you know you can make so many things just out of 1 bucket of milk?
+
+Required Tools and Blocks are:
+* [[Mixing bowl]]
+* [[Press Block]]
+* Hot Pot (see [[Heating]]) or Oven
+* A sword (for quicker harvesting of mate cheese blocks)
+
+All ingredients as well as the cheese blocks have the usual stack limit of 16! 
+
+Once you crafted a cheese block you need to place it in a dry and dimly lit place.
+
+Cheese has very strict conditions to mature:
+- If you harvest your cheese to early you have to start over. You see a change of color one the cheese is ready to harvest.
+- Your cheese will not mature if it is to lit, the cold light of soul flames give the best flavor to your maturing cheese. 
+- If your cheese is close to any water it has a chance to mold and destroy your cheese block.
+- Make sure you place it in a sterile place like woods, stones and metals. Dirt and other similar surfaces have also a change of causing mold.
+
+Maturing times:
+Mozzarella = immediately
+Havarti ~ 1 Minecraft Day
+Gouda ~ 2-3 Minecraft Days
+Feta ~ 3 Minecraft Days
+Blue vein ~ 3 Minecraft Days
+Cheddar ~ 6-12 Minecraft Days
+Parmesan ~ 12-24 Minecraft Days
+
+You can cut the cheese in slices or grind them and use them in any recipe that needs cheese. The longer matured cheeses add such good flavor to your meals, that they add an effect.
+
+![cheese_production](https://github.com/TeamRedDragon/RedDragon-Nutritious-Noms/wiki/images/cheese_production.gif)
