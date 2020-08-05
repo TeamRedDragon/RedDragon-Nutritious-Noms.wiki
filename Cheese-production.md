@@ -55,11 +55,11 @@ You can cut the cheese in slices or grind them and use them in any recipe that n
 
 * Havarti grants 1 Instant Health  
 * Swiss Cheese grants 1 Saturation
-* Feta grants 0:05 min Regeneration II
-* Gorgonzola grants 2:00 min Night Vison I
-* Cheerus grants 0:10 min Levitate and 0:30 min Jump Boost
-* Cheddar grants 2:00 min Absorption I
-* Parmesan grants 2:00 min Luck I
+* Feta grants 2sec Regeneration I
+* Gorgonzola grants 12sec Night Vison I
+* Cheerus grants 4sec Levitate and 6sec Jump Boost
+* Cheddar grants 12sec Absorption I
+* Parmesan grants 12sec Luck I
 </details>
 
 ### Production chain chart
