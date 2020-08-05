@@ -19,11 +19,12 @@ Once you crafted a cheese block you need to place it in a dry and dimly lit plac
 - Make sure you place it in a sterile place like woods, stones and metals. Dirt and other similar surfaces have also a change of causing mold.
 
 ### Cheese maturing durations
-*  Mozzarella = immediately
+*  Mozzarella ~ 1 Minecraft Day
 *  Havarti ~ 1 Minecraft Month
-*  Gouda ~ 2-3 Minecraft Months
+*  Swiss Cheese ~ 2-3 Minecraft Months
 *  Feta ~ 3 Minecraft Months
-*  Blue vein ~ 3 Minecraft Months
+*  Gorgonzola n ~ 3 Minecraft Months
+*  Cheerus ~ 3-6 Minecraft Months
 *  Cheddar ~ 6-12 Minecraft Months
 *  Parmesan ~ 12-24 Minecraft Months
 
@@ -53,9 +54,10 @@ You can cut the cheese in slices or grind them and use them in any recipe that n
   <summary>Detailed Effects - Spoiler warning</summary>
 
 * Havarti grants 1 Instant Health  
-* Gouda grants 1 Saturation
+* Swiss Cheese grants 1 Saturation
 * Feta grants 0:05 min Regeneration II
-* Blue vein grants 2:00 min Night Vison I
+* Gorgonzola grants 2:00 min Night Vison I
+* Cheerus grants 0:10 min Levitate and 0:30 min Jump Boost
 * Cheddar grants 2:00 min Absorption I
 * Parmesan grants 2:00 min Luck I
 </details>
