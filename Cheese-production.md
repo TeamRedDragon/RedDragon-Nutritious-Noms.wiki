@@ -12,21 +12,33 @@ All ingredients as well as the cheese blocks have the usual stack limit of 16!
 
 Once you crafted a cheese block you need to place it in a dry and dimly lit place.
 
-Cheese has very strict conditions to mature:
+### Cheese maturing conditions
 - If you harvest your cheese to early you have to start over. You see a change of color one the cheese is ready to harvest.
 - Your cheese will not mature if it is to lit, the cold light of soul flames give the best flavor to your maturing cheese. 
 - If your cheese is close to any water it has a chance to mold and destroy your cheese block.
 - Make sure you place it in a sterile place like woods, stones and metals. Dirt and other similar surfaces have also a change of causing mold.
 
-Maturing times:
-Mozzarella = immediately
-Havarti ~ 1 Minecraft Day
-Gouda ~ 2-3 Minecraft Days
-Feta ~ 3 Minecraft Days
-Blue vein ~ 3 Minecraft Days
-Cheddar ~ 6-12 Minecraft Days
-Parmesan ~ 12-24 Minecraft Days
+### Cheese maturing durations
+*  Mozzarella = immediately
+*  Havarti ~ 1 Minecraft Day
+*  Gouda ~ 2-3 Minecraft Days
+*  Feta ~ 3 Minecraft Days
+*  Blue vein ~ 3 Minecraft Days
+*  Cheddar ~ 6-12 Minecraft Days
+*  Parmesan ~ 12-24 Minecraft Days
 
 You can cut the cheese in slices or grind them and use them in any recipe that needs cheese. The longer matured cheeses add such good flavor to your meals, that they add an effect.
 
+<details>
+  <summary>Detailed Effects - Spoiler warning</summary>
+
+* Havarti grants 1 Instant Health  
+* Gouda grants 1 Saturation
+* Feta grants 0:05 min Regeneration II
+* Blue vein grants 2:00 min Night Vison I
+* Cheddar grants 2:00 min Absorption I
+* Parmesan grants 2:00 min Luck I
+</details>
+
+### Production chain chart
 ![cheese_production](https://github.com/TeamRedDragon/RedDragon-Nutritious-Noms/wiki/images/cheese_production.gif)
