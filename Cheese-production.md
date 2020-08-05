@@ -20,12 +20,32 @@ Once you crafted a cheese block you need to place it in a dry and dimly lit plac
 
 ### Cheese maturing durations
 *  Mozzarella = immediately
-*  Havarti ~ 1 Minecraft Day
-*  Gouda ~ 2-3 Minecraft Days
-*  Feta ~ 3 Minecraft Days
-*  Blue vein ~ 3 Minecraft Days
-*  Cheddar ~ 6-12 Minecraft Days
-*  Parmesan ~ 12-24 Minecraft Days
+*  Havarti ~ 1 Minecraft Month
+*  Gouda ~ 2-3 Minecraft Months
+*  Feta ~ 3 Minecraft Months
+*  Blue vein ~ 3 Minecraft Months
+*  Cheddar ~ 6-12 Minecraft Months
+*  Parmesan ~ 12-24 Minecraft Months
+
+<details>
+  <summary>Propability calculations - Spoiler warning</summary>
+
+* Assuming default 20 random ticks per second
+* 20min = 1 Minecraft day = * 24,000ticks
+* 300min = 1 Minecraft Month (8 Minecraft Days) = 192,000 ticks
+* On average ~ 1365 ticks per random block tick or 68sec
+* On average ~ 18 random block ticks per Minecraft day
+* On average ~ 137 random block ticks per Minecraft month
+
+Mature Time Calculations:
+* 1 Day     ~18   random block ticks ~ 66.67% chance to progress per random block tick
+* 1 Month   ~141  random block ticks ~ 8.85% chance to progress per random block tick
+* 2 Month   ~282  random block ticks ~ 4.25% change to progress per random block tick
+* 3 Month   ~423  random block ticks ~ 2.84% change to progress per random block tick
+* 6 Month   ~847  random block ticks ~ 1.42% change to progress per random block tick
+* 12 Month  ~1694 random block ticks ~ 0.71% change to progress per random block tick
+* 24 Months ~3388 random block ticks ~ 0.35% change to progress per random block tick
+</details>
 
 You can cut the cheese in slices or grind them and use them in any recipe that needs cheese. The longer matured cheeses add such good flavor to your meals, that they add an effect.
 
