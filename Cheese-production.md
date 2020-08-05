@@ -30,10 +30,10 @@ Once you crafted a cheese block you need to place it in a dry and dimly lit plac
 <details>
   <summary>Propability calculations - Spoiler warning</summary>
 
-* Assuming default 20 random ticks per second
-* 20min = 1 Minecraft day = * 24,000ticks
-* 300min = 1 Minecraft Month (8 Minecraft Days) = 192,000 ticks
-* On average ~ 1365 ticks per random block tick or 68sec
+* Assuming default random ticks speed of 20
+* 1 Minecraft day = 24,000ticks = 20min
+* 1 Minecraft Month (8 Minecraft Days) = 192,000 ticks = 160min
+* On average ~ 1365 ticks per for a block to random tick = 68sec
 * On average ~ 18 random block ticks per Minecraft day
 * On average ~ 137 random block ticks per Minecraft month
 
