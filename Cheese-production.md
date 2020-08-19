@@ -56,11 +56,11 @@ You can cut the cheese in slices or grind them and use them in any recipe that n
 * Havarti grants 1 Instant Health  
 * Swiss Cheese grants 1 Saturation
 * Feta grants 2sec Regeneration I
-* Gorgonzola grants 12sec Night Vison I
+* Gorgonzola grants 12sec Night Vision I
 * Cheerus grants 4sec Levitate and 6sec Jump Boost
 * Cheddar grants 12sec Absorption I
 * Parmesan grants 12sec Luck I
 </details>
 
 ### Production chain chart
-![cheese_production](https://github.com/TeamRedDragon/RedDragon-Nutritious-Noms/wiki/images/cheese_production.gif)
+![cheese_production](/images/cheese_production.gif)
