@@ -63,4 +63,4 @@ You can cut the cheese in slices or grind them and use them in any recipe that n
 </details>
 
 ### Production chain chart
-![Cheese Production Chart](https://github.com/user-attachments/assets/4830152f-9a8c-46d5-8664-a8d924b240c9)
+![Cheese Production Chart](https://github.com/user-attachments/assets/40a2ecc1-9172-46b4-86cd-e943c95c8856)
